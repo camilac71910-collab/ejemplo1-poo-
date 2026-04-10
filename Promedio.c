@@ -1,6 +1,5 @@
 #include <stdio.h>
 
-// Promedio de 2 notas para estudiante
 int main() {
     float n1, n2, promedio;
 
@@ -16,7 +15,7 @@ int main() {
 
     promedio = (n1 + n2) / 2;
 
-    printf("El promedio es: %.2f\n", promedio);
+    printf("El promedio del estudiante es: %.2f\n", promedio);
 
     if (promedio >= 14) {
         printf("Aprobado\n");
