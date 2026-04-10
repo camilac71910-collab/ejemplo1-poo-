@@ -2,21 +2,21 @@
 
 // Promedio de 2 notas para estudiante
 int main() {
-    int n1, n2, prom;
+    int num1, n2, promedio;
 
     do {
         printf("Ingrese la primera nota: ");
-        scanf("%f", &n1);
-    } while (n1 < 0 || n1 > 20);
+        scanf("%f", &num1);
+    } while (num1 < 0 || num1 > 20);
 
      do {
         printf("Ingrese la segunda nota: ");
         scanf("%f", &n2);
     } while (n2 < 0 || n2 > 20);
 
-    prom = (n1 + n2) / 2;
+    promedio = (num1 + n2) / 2;
 
-    printf("El promedio es: %.2f\n", prom);
+    printf("El promedio es: %.2f\n", promedio);
 
     if (promedio >= 14) {
         printf("Aprobado\n");
