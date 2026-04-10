@@ -19,7 +19,13 @@ int main() {
 
     if (promedio >= 14) {
         printf("Aprobado\n");
-    } else {
+    }
+
+    if (promedio >= 11 && promedio < 14) {
+        printf("Supletorio\n");
+    }
+
+    if (promedio < 11) {
         printf("Desaprobado\n");
     }
 
